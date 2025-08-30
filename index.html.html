@@ -1,0 +1,357 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Adil CCTV Traders - Gilgit Baltistan</title> <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet"> <style> /* Global Styles */ * { margin: 0; padding: 0; box-sizing: border-box; } body { font-family: 'Open Sans', sans-serif; line-height: 1.6; color: #333; } .container { width: 90%; max-width: 1200px; margin: 0 auto; } a { text-decoration: none; color: inherit; } .btn { display: inline-block; padding: 10px 20px; background: #007BFF; color: white; border-radius: 5px; font-weight: 600; transition: background 0.3s; } .btn:hover { background: #0056b3; }    /* Header */
+    header {
+        background: white;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        padding: 15px 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo {
+        font-size: 24px;
+        font-weight: 700;
+        color: #007BFF;
+    }
+    nav ul {
+        display: flex;
+        list-style: none;
+    }
+    nav ul li {
+        margin-left: 20px;
+    }
+    nav ul li a:hover {
+        color: #007BFF;
+    }
+    .contact-info {
+        display: flex;
+        align-items: center;
+    }
+    .contact-info span {
+        margin-left: 10px;
+    }
+
+    /* Hero Section */
+    .hero {
+        background: url('https://via.placeholder.com/1200x500') no-repeat center/cover;
+        height: 500px;
+        display: flex;
+        align-items: center;
+        color: white;
+        text-align: center;
+        position: relative;
+    }
+    .hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+    }
+    .hero-content {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+    }
+    .hero h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+    }
+    .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+    .hero-btns {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero-btns .btn {
+        padding: 12px 25px;
+    }
+
+    /* Features Section */
+    .features {
+        padding: 60px 0;
+        background: #f9f9f9;
+    }
+    .section-title {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2rem;
+        color: #007BFF;
+    }
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+    .feature-card {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        text-align: center;
+    }
+    .feature-card i {
+        font-size: 2.5rem;
+        color: #007BFF;
+        margin-bottom: 15px;
+    }
+    .feature-card h3 {
+        margin-bottom: 15px;
+    }
+
+    /* Products Section */
+    .products {
+        padding: 60px 0;
+    }
+    .products-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+    .product-card {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    .product-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .product-info {
+        padding: 20px;
+    }
+    .product-info h3 {
+        margin-bottom: 10px;
+    }
+    .product-info .price {
+        font-weight: 700;
+        color: #007BFF;
+        margin-bottom: 15px;
+    }
+
+    /* Testimonials */
+    .testimonials {
+        padding: 60px 0;
+        background: #f9f9f9;
+    }
+    .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+    .testimonial-card {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    .testimonial-card p {
+        font-style: italic;
+        margin-bottom: 15px;
+    }
+    .testimonial-card .author {
+        font-weight: 700;
+    }
+
+    /* Footer */
+    footer {
+        background: #333;
+        color: white;
+        padding: 40px 0 20px;
+    }
+    .footer-content {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        margin-bottom: 30px;
+    }
+    .footer-column h3 {
+        margin-bottom: 20px;
+        font-size: 1.2rem;
+    }
+    .footer-column ul {
+        list-style: none;
+    }
+    .footer-column ul li {
+        margin-bottom: 10px;
+    }
+    .footer-column ul li a:hover {
+        color: #007BFF;
+    }
+    .social-icons {
+        display: flex;
+        gap: 15px;
+    }
+    .social-icons a {
+        font-size: 1.5rem;
+    }
+    .copyright {
+        text-align: center;
+        padding-top: 20px;
+        border-top: 1px solid #444;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .header-content {
+            flex-direction: column;
+            gap: 15px;
+        }
+        nav ul {
+            margin-top: 15px;
+        }
+        .features-grid, .products-grid, .testimonials-grid, .footer-content {
+            grid-template-columns: 1fr;
+        }
+        .hero {
+            height: 400px;
+        }
+        .hero h1 {
+            font-size: 2rem;
+        }
+    }
+</style>
+</head> <body> <!-- Header --> <header> <div class="container header-content"> <div class="logo">Adil CCTV Traders</div> <nav> <ul> <li><a href="#">Home</a></li> <li><a href="#">Products</a></li> <li><a href="#">Services</a></li> <li><a href="#">About Us</a></li> <li><a href="#">Contact</a></li> </ul> </nav> <div class="contact-info"> <span>📞 +92 123 4567890</span> </div> </div> </header><!-- Hero Section -->
+<section class="hero">
+    <div class="container hero-content">
+        <h1>Your Trusted Partner for CCTV Solutions in Gilgit Baltistan</h1>
+        <p>Premium quality CCTV cameras and security systems for homes and businesses.</p>
+        <div class="hero-btns">
+            <a href="#" class="btn">Explore Products</a>
+            <a href="#" class="btn">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <i>🔒</i>
+                <h3>24/7 Support</h3>
+                <p>Round-the-clock assistance for all your security needs.</p>
+            </div>
+            <div class="feature-card">
+                <i>🏆</i>
+                <h3>Premium Quality</h3>
+                <p>High-quality CCTV systems from trusted brands.</p>
+            </div>
+            <div class="feature-card">
+                <i>🛠️</i>
+                <h3>Expert Installation</h3>
+                <p>Professional setup and maintenance services.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="products">
+    <div class="container">
+        <h2 class="section-title">Our Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200" alt="CCTV Camera">
+                <div class="product-info">
+                    <h3>HD Dome Camera</h3>
+                    <p>Perfect for indoor surveillance with 1080p resolution.</p>
+                    <div class="price">PKR 15,000</div>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200" alt="CCTV Camera">
+                <div class="product-info">
+                    <h3>Outdoor Bullet Camera</h3>
+                    <p>Weatherproof design for outdoor security.</p>
+                    <div class="price">PKR 20,000</div>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x200" alt="CCTV Camera">
+                <div class="product-info">
+                    <h3>Wireless CCTV System</h3>
+                    <p>Easy-to-install wireless solution for homes.</p>
+                    <div class="price">PKR 25,000</div>
+                    <a href="#" class="btn">View Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+    <div class="container">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p>"Adil CCTV Traders provided excellent service and high-quality products. Highly recommended!"</p>
+                <div class="author">- Ali Khan</div>
+            </div>
+            <div class="testimonial-card">
+                <p>"The installation team was professional and efficient. Very satisfied with the results."</p>
+                <div class="author">- Sara Ahmed</div>
+            </div>
+            <div class="testimonial-card">
+                <p>"Great customer support and reliable products. Will definitely use their services again."</p>
+                <div class="author">- Usman Malik</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Adil CCTV Traders</h3>
+                <p>Your trusted partner for security solutions in Gilgit Baltistan.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>📞 +92 3115828358</li>
+                    <li>📧 info@adilcctv.com</li>
+                    <li>📍 Gilgit Baltistan, Pakistan</li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#">📱</a>
+                    <a href="#">📘</a>
+                    <a href="#">📸</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Adil CCTV Traders. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
